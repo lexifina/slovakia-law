@@ -225,6 +225,85 @@
       "note": "Časová verzia účinná od 2025-11-01. Novela: 255/2025 Z. z.",
       "version": "/SK/ZZ/1992/460/20251101",
       "source": "https://static.slov-lex.sk/static/SK/ZZ/1992/460/20251101.html"
+    },
+    {
+      "provision": "čl. 154c",
+      "note": "Article 154c names no treaty; the UN human-rights treaties with a ratification, accession or succession recorded before 1 July 2001 are listed under ratified_instruments (OHCHR treaty body database). Council of Europe and other regional instruments are not listed.",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=158&Lang=EN"
+    }
+  ],
+  "ratified_instruments": [
+    {
+      "instrument": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+      "abbreviation": "CAT",
+      "signature": "",
+      "ratification": "1993-05-28",
+      "mode": "succession",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=158&Lang=EN"
+    },
+    {
+      "instrument": "International Covenant on Civil and Political Rights",
+      "abbreviation": "CCPR",
+      "signature": "",
+      "ratification": "1993-05-28",
+      "mode": "succession",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=158&Lang=EN"
+    },
+    {
+      "instrument": "Second Optional Protocol to the International Covenant on Civil and Political Rights aiming to the abolition of the death penalty",
+      "abbreviation": "CCPR-OP2-DP",
+      "signature": "22 Sep 1998",
+      "ratification": "1999-06-22",
+      "mode": "ratification",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=158&Lang=EN"
+    },
+    {
+      "instrument": "Convention on the Elimination of All Forms of Discrimination against Women",
+      "abbreviation": "CEDAW",
+      "signature": "",
+      "ratification": "1993-05-28",
+      "mode": "succession",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=158&Lang=EN"
+    },
+    {
+      "instrument": "International Convention on the Elimination of All Forms of Racial Discrimination",
+      "abbreviation": "CERD",
+      "signature": "",
+      "ratification": "1993-05-28",
+      "mode": "succession",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=158&Lang=EN"
+    },
+    {
+      "instrument": "International Covenant on Economic, Social and Cultural Rights",
+      "abbreviation": "CESCR",
+      "signature": "",
+      "ratification": "1993-05-28",
+      "mode": "succession",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=158&Lang=EN"
+    },
+    {
+      "instrument": "Convention on the Rights of the Child",
+      "abbreviation": "CRC",
+      "signature": "",
+      "ratification": "1993-05-28",
+      "mode": "succession",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=158&Lang=EN"
+    },
+    {
+      "instrument": "Optional Protocol to the International Covenant on Civil and Political Rights",
+      "abbreviation": "CCPR-OP1",
+      "signature": "YES",
+      "ratification": "1993-05-28",
+      "mode": "ratification",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=158&Lang=EN"
+    },
+    {
+      "instrument": "Optional Protocol to the Convention on the Elimination of All Forms of Discrimination against Women",
+      "abbreviation": "CEDAW-OP",
+      "signature": "YES",
+      "ratification": "2000-11-17",
+      "mode": "ratification",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=158&Lang=EN"
     }
   ]
 }
