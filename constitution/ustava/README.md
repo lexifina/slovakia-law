@@ -185,3 +185,5 @@
 | Čl. 155 | [cl-155.md](cl-155.md) | 0 |  |
 | Čl. 156 | [cl-156.md](cl-156.md) | 0 |  |
 | Záver | [zaver.md](zaver.md) | 0 |  |
+
+Stav: notes.json uvádza ustanovenia, ktoré stratili účinnosť nálezom Ústavného súdu PL. ÚS 21/2014 (č. 40/2019 Z. z., 23. 2. 2019).
