@@ -187,3 +187,5 @@
 | Záver | [zaver.md](zaver.md) | 0 |  |
 
 Stav: notes.json uvádza ustanovenia, ktoré stratili účinnosť nálezom Ústavného súdu PL. ÚS 21/2014 (č. 40/2019 Z. z., 23. 2. 2019).
+
+Poznámky: notes.json uvádza aj históriu časových verzií zo Slov-Lex (dátumy účinnosti a novely), `tools/constitution/slovlex_history.py`.
