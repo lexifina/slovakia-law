@@ -10,7 +10,7 @@ Ako global-law meria, nakoľko je aktuálna každá krajina: [global-law FRESHNE
 
 - Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-11-23 16:36 UTC**.
 - Predpisy uložené tu: 25 809; aktuálne podľa zdroja: 25 793; v zdroji zmenené od verzie uloženej tu: 16; už nie sú v zdroji: 0.
-- Nezverejnené: 106 (v zdroji zmenené od verzie uloženej tu: 16, zadržané kontrolou: 44, účinné neskôr: 40, nové v zdroji, tu ešte nezverejnené: 6); bez dôvodu: 0.
+- Nezverejnené: 106 (v zdroji zmenené od verzie uloženej tu: 15, zadržané kontrolou: 45, účinné neskôr: 40, nové v zdroji, tu ešte nezverejnené: 6); bez dôvodu: 0.
 
 ### Slov-Lex: Register opatrení · `slovakia/national/acts`
 
