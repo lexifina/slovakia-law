@@ -14,14 +14,14 @@ Ako global-law meria, nakoľko je aktuálna každá krajina: [global-law FRESHNE
 
 ### Slov-Lex: Register opatrení · `slovakia/national/acts`
 
-- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-11-29 05:21 UTC**.
+- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-11-30 05:33 UTC**.
 - Predpisy uložené tu: 369; aktuálne podľa zdroja: 369; v zdroji zmenené od verzie uloženej tu: 0; už nie sú v zdroji: 0.
 - S prameňom porovnané pri tomto čítaní: 53 z 369 predpisov v repozitári; ostatné sa pri tomto čítaní neporovnávali (pozri poznámku kontroly).
 - Nezverejnené: 4 (krok zlyhal: 2, účinné neskôr: 2); bez dôvodu: 0.
 
 ### Bratislava: register všeobecne záväzných nariadení (VZN) · `slovakia/national/acts`
 
-- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-11-29 05:22 UTC**.
+- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-11-30 05:33 UTC**.
 - Predpisy uložené tu: 325; aktuálne podľa zdroja: 322; v zdroji zmenené od verzie uloženej tu: 3; už nie sú v zdroji: 0.
 - S prameňom porovnané pri tomto čítaní: 9 z 325 predpisov v repozitári; ostatné sa pri tomto čítaní neporovnávali (pozri poznámku kontroly).
 - Nezverejnené: 37 (v zdroji zmenené od verzie uloženej tu: 3, nové v zdroji, tu ešte nezverejnené: 32, účinné neskôr: 2); bez dôvodu: 0.
@@ -40,7 +40,7 @@ Ako global-law meria, nakoľko je aktuálna každá krajina: [global-law FRESHNE
 
 ### Nitra: register všeobecne záväzných nariadení (VZN) · `slovakia/national/acts`
 
-- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-11-29 05:26 UTC**.
+- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-11-30 05:37 UTC**.
 - Predpisy uložené tu: 113; aktuálne podľa zdroja: 113; v zdroji zmenené od verzie uloženej tu: 0; už nie sú v zdroji: 0.
 - S prameňom porovnané pri tomto čítaní: 4 z 113 predpisov v repozitári; ostatné sa pri tomto čítaní neporovnávali (pozri poznámku kontroly).
 - Nezverejnené: 3 (zadržané kontrolou: 3); bez dôvodu: 0.
