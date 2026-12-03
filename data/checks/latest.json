@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T15:14:23Z",
+ "generated": "2026-12-03T05:35:26Z",
  "latest": {
   "banskabystrica-vzn|slovakia/national/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {
     "current": 82,
@@ -15,11 +15,11 @@
     "repo": 86,
     "source_in_scope": 234
    },
-   "check_id": "sk-banskabystrica-vzn-20261202T151406Z",
+   "check_id": "sk-banskabystrica-vzn-20261203T053253Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
    "error": "UnicodeEncodeError: 'ascii' codec can't encode character '\\u010d' in position 17: ordinal not in range(128)",
-   "finished": "2026-12-02T15:14:21Z",
+   "finished": "2026-12-03T05:33:10Z",
    "flags": [
     {
      "detail": "151 records new or changed in the register over 7 days ago are not here yet",
@@ -39,12 +39,14 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "VZN 10/2025 (Banská Bystrica)"
+    ],
     "removed": []
    },
-   "snapshot": "2026-11-11",
+   "snapshot": "2026-12-02",
    "source": "banskabystrica-vzn",
-   "started": "2026-12-02T15:14:06Z",
+   "started": "2026-12-03T05:32:53Z",
    "unexplained": 0,
    "update": {},
    "verify": null
@@ -58,15 +60,15 @@
     "method": "the VZN's own page on the city's site (Source:) must link the document held here (its file name); the check reads the city's register service",
     "rows": [
      {
-      "id": "VZN 10/2021 (Bratislava)",
+      "id": "VZN 5/2009 (Bratislava)",
       "published": false,
-      "read": "https://bratislava.sk/vzn/10-2021",
+      "read": "https://bratislava.sk/vzn/5-2009",
       "verdict": "match_new"
      },
      {
-      "id": "VZN 11/2019 (Bratislava)",
+      "id": "VZN 12/2007 (Bratislava)",
       "published": false,
-      "read": "https://bratislava.sk/vzn/11-2019",
+      "read": "https://bratislava.sk/vzn/12-2007",
       "verdict": "match_new"
      }
     ],
@@ -85,11 +87,11 @@
     "repo": 325,
     "source_in_scope": 359
    },
-   "check_id": "sk-bratislava-vzn-20261202T053208Z",
+   "check_id": "sk-bratislava-vzn-20261203T053104Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
    "error": null,
-   "finished": "2026-12-02T05:32:40Z",
+   "finished": "2026-12-03T05:31:35Z",
    "flags": [
     {
      "detail": "35 items new or changed at the source over 7 days ago are not here yet",
@@ -114,7 +116,7 @@
    },
    "snapshot": "2026-10-22",
    "source": "bratislava-vzn",
-   "started": "2026-12-02T05:32:08Z",
+   "started": "2026-12-03T05:31:04Z",
    "unexplained": 0,
    "update": {
     "document_bytes": 348674,
@@ -141,15 +143,15 @@
     "method": "the VZN's own page on the city's site (Source:) must link the document held here (its file name); the check reads the city's register service",
     "rows": [
      {
-      "id": "VZN 2/2024 (Nitra)",
+      "id": "VZN 1/2013 (Nitra)",
       "published": false,
-      "read": "https://nitra.sk/vzn/vzn-c-2-2024/",
+      "read": "https://nitra.sk/vzn/vzn-c-1-2013/",
       "verdict": "match_new"
      },
      {
-      "id": "VZN 2/2022 (Nitra)",
+      "id": "VZN 4/2021 (Nitra)",
       "published": false,
-      "read": "https://nitra.sk/vzn/vzn-c-2-2022/",
+      "read": "https://nitra.sk/vzn/vzn-c-4-2021/",
       "verdict": "match_new"
      }
     ],
@@ -168,11 +170,11 @@
     "repo": 113,
     "source_in_scope": 116
    },
-   "check_id": "sk-nitra-vzn-20261202T053416Z",
+   "check_id": "sk-nitra-vzn-20261203T053310Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
    "error": null,
-   "finished": "2026-12-02T05:36:28Z",
+   "finished": "2026-12-03T05:35:23Z",
    "flags": [],
    "gap": 3,
    "note": "the register lists 124 records; not law here and not counted as gaps: 6 drafts (Návrh ...), 1 with no number; 1 records repeat a number already listed (the first is kept)",
@@ -192,7 +194,7 @@
    },
    "snapshot": "2026-11-25",
    "source": "nitra-vzn",
-   "started": "2026-12-02T05:34:16Z",
+   "started": "2026-12-03T05:33:10Z",
    "unexplained": 0,
    "update": {
     "document_bytes": 49013109,
@@ -214,48 +216,47 @@
    "attempt": 1,
    "audit": {
     "match_neither": 0,
-    "match_new": 5,
+    "match_new": 4,
     "match_old": 0,
     "method": "the version's PDF on Slov-Lex (the consolidated text as Slov-Lex prints it; the check and verify read its HTML): the share of the folder's letters and digits found in the PDF's text layer, 97% or more (and more than in the previous version's PDF for a changed item)",
     "rows": [
      {
-      "id": "2016/26",
+      "id": "2021/14",
       "published": false,
-      "read": "https://static.slov-lex.sk/pdf/SK/OP/2016/26/OP_2016_26_20170101.pdf",
+      "read": "https://static.slov-lex.sk/pdf/SK/OP/2021/14/OP_2021_14_20220101.pdf",
       "share": 1.0,
       "verdict": "match_new"
      },
      {
-      "id": "2016/6",
+      "id": "2017/45",
       "published": false,
-      "read": "https://static.slov-lex.sk/pdf/SK/OP/2016/6/OP_2016_6_20160401.pdf",
+      "read": "https://static.slov-lex.sk/pdf/SK/OP/2017/45/OP_2017_45_20180101.pdf",
+      "verdict": "unread"
+     },
+     {
+      "id": "2018/39",
+      "published": false,
+      "read": "https://static.slov-lex.sk/pdf/SK/OP/2018/39/OP_2018_39_20181231.pdf",
       "share": 1.0,
       "verdict": "match_new"
      },
      {
-      "id": "2021/32",
+      "id": "2018/41",
       "published": false,
-      "read": "https://static.slov-lex.sk/pdf/SK/OP/2021/32/OP_2021_32_20211231.pdf",
+      "read": "https://static.slov-lex.sk/pdf/SK/OP/2018/41/OP_2018_41_20190101.pdf",
       "share": 1.0,
       "verdict": "match_new"
      },
      {
-      "id": "2022/12",
+      "id": "2021/23",
       "published": false,
-      "read": "https://static.slov-lex.sk/pdf/SK/OP/2022/12/OP_2022_12_20220601.pdf",
-      "share": 1.0,
-      "verdict": "match_new"
-     },
-     {
-      "id": "2025/28",
-      "published": false,
-      "read": "https://static.slov-lex.sk/pdf/SK/OP/2025/28/OP_2025_28_20260101.pdf",
+      "read": "https://static.slov-lex.sk/pdf/SK/OP/2021/23/OP_2021_23_20211015.pdf",
       "share": 1.0,
       "verdict": "match_new"
      }
     ],
     "sampled": 5,
-    "unread": 0
+    "unread": 1
    },
    "census": {
     "checked": 53,
@@ -269,11 +270,11 @@
     "repo": 369,
     "source_in_scope": 373
    },
-   "check_id": "sk-slov-lex-op-20261202T052843Z",
+   "check_id": "sk-slov-lex-op-20261203T052831Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
    "error": null,
-   "finished": "2026-12-02T05:32:08Z",
+   "finished": "2026-12-03T05:31:04Z",
    "flags": [],
    "gap": 4,
    "note": null,
@@ -283,7 +284,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 144,
+   "requests": 141,
    "runner": "lawwatch slovakia (c8711dc275)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -293,7 +294,7 @@
    },
    "snapshot": null,
    "source": "slov-lex-op",
-   "started": "2026-12-02T05:28:43Z",
+   "started": "2026-12-03T05:28:31Z",
    "unexplained": 0,
    "update": {
     "failed": 2
@@ -314,7 +315,7 @@
    }
   },
   "slov-lex-zz|slovakia/national/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {
     "current": 25775,
@@ -327,11 +328,11 @@
     "repo": 25809,
     "source_in_scope": 25908
    },
-   "check_id": "sk-slov-lex-zz-20261202T150436Z",
+   "check_id": "sk-slov-lex-zz-20261203T052023Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
    "error": "RuntimeError: stale HEAD on 3 file(s) this batch touched, e.g. ['zz/2019/478/clanok-1.md', 'zz/2019/478/clanok-2.md', 'zz/2019/478/zaver.md']: restate the in-force text after an older version (global-law check 11)",
-   "finished": "2026-12-02T15:13:02Z",
+   "finished": "2026-12-03T05:28:31Z",
    "flags": [],
    "gap": 133,
    "note": "731 unnumbered items at Slov-Lex (368 Redakčné oznámenie, 181 Oznámenie, 90 Uznesenie, 68 Opatrenie, 11 (Ostatné), 5 Nález, 3 Rozkaz, 2 Rozhodnutie, 1 Štatút, 1 Postup, 1 Poriadok; numbered by part, e.g. c40-o4/1989 Zb.) are outside this repository's numbered layout (<year>/<number>/): not counted as gaps; 79 held acts the search list shows newer or ended are current by the act's own version list on Slov-Lex, which the builder reads (a version with the same text, or no end there)",
@@ -351,7 +352,7 @@
    },
    "snapshot": "2026-12-02",
    "source": "slov-lex-zz",
-   "started": "2026-12-02T15:04:36Z",
+   "started": "2026-12-03T05:20:23Z",
    "unexplained": 0,
    "update": {
     "added": 29,
@@ -361,7 +362,7 @@
    "verify": null
   },
   "zilina-vzn|slovakia/national/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {
     "current": 366,
@@ -374,11 +375,11 @@
     "repo": 388,
     "source_in_scope": 520
    },
-   "check_id": "sk-zilina-vzn-20261202T151302Z",
+   "check_id": "sk-zilina-vzn-20261203T053135Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
    "error": "UnicodeEncodeError: 'ascii' codec can't encode character '\\u010d' in position 36: ordinal not in range(128)",
-   "finished": "2026-12-02T15:14:06Z",
+   "finished": "2026-12-03T05:32:52Z",
    "flags": [
     {
      "detail": "124 records new or changed in the register over 7 days ago are not here yet",
@@ -403,7 +404,7 @@
    },
    "snapshot": "2026-11-27",
    "source": "zilina-vzn",
-   "started": "2026-12-02T15:13:02Z",
+   "started": "2026-12-03T05:31:35Z",
    "unexplained": 0,
    "update": {},
    "verify": null
