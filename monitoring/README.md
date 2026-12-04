@@ -6,7 +6,7 @@
 
 Ako global-law monitoruje všetky krajiny: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Táto stránka robí to isté len pre Slovensko: každé čítanie oficiálneho zdroja, kedy prebehlo a čo z neho vyplynulo (pridané, zmenené a zrušené predpisy). Strojovo čitateľná podoba je v [data/checks/](../data/checks/) (JSON Lines, schéma `lexifina-check/1`), v `git log` ako commity `Kind: check` a po mesiacoch v [checks/](checks/).
 
-**Posledná kontrola:** 2026-12-04 05:36 UTC, Nitra: register všeobecne záväzných nariadení (VZN): prečítané adresy: 128; pridané 0, zmenené 0, zrušené 0; bez zmeny; nezverejnené 3, z toho bez dôvodu 0.
+**Posledná kontrola:** 2026-12-04 15:17 UTC, Banská Bystrica: register všeobecne záväzných nariadení (VZN): prečítané adresy: 17; pridané 0, zmenené 0, zrušené 0; kontrola zlyhala; nezverejnené 152, z toho bez dôvodu 0. Príznaky: `publish-lag`.
 
 ## Zdroje
 
@@ -23,6 +23,30 @@ Ako global-law monitoruje všetky krajiny: [global-law monitoring/](https://gith
 
 | Začiatok (UTC) | Zdroj | Prečítané | Pridané | Zmenené | Zrušené | Nezverejnené (bez dôvodu) | Výsledok | Commity |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-04 15:16](checks/2026-12.md#sk-banskabystrica-vzn-20261204t151654z) | banskabystrica-vzn | 17 | 0 | 0 | 0 | 152 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 15:15](checks/2026-12.md#sk-zilina-vzn-20261204t151531z) | zilina-vzn | 57 | 0 | 0 | 0 | 154 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 15:05](checks/2026-12.md#sk-slov-lex-zz-20261204t150527z) | slov-lex-zz | 459 | 0 | 0 | 0 | 136 (0) | kontrola zlyhala | — |
+| [2026-12-04 14:13](checks/2026-12.md#sk-banskabystrica-vzn-20261204t141358z) | banskabystrica-vzn | 17 | 0 | 0 | 0 | 152 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 14:12](checks/2026-12.md#sk-zilina-vzn-20261204t141249z) | zilina-vzn | 57 | 0 | 0 | 0 | 154 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 14:04](checks/2026-12.md#sk-slov-lex-zz-20261204t140438z) | slov-lex-zz | 459 | 0 | 0 | 0 | 136 (0) | kontrola zlyhala | — |
+| [2026-12-04 13:14](checks/2026-12.md#sk-banskabystrica-vzn-20261204t131401z) | banskabystrica-vzn | 17 | 0 | 0 | 0 | 152 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 13:12](checks/2026-12.md#sk-zilina-vzn-20261204t131257z) | zilina-vzn | 57 | 0 | 0 | 0 | 154 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 13:04](checks/2026-12.md#sk-slov-lex-zz-20261204t130444z) | slov-lex-zz | 459 | 0 | 0 | 0 | 136 (0) | kontrola zlyhala | — |
+| [2026-12-04 12:13](checks/2026-12.md#sk-banskabystrica-vzn-20261204t121358z) | banskabystrica-vzn | 17 | 0 | 0 | 0 | 152 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 12:12](checks/2026-12.md#sk-zilina-vzn-20261204t121254z) | zilina-vzn | 57 | 0 | 0 | 0 | 154 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 12:04](checks/2026-12.md#sk-slov-lex-zz-20261204t120440z) | slov-lex-zz | 459 | 0 | 0 | 0 | 136 (0) | kontrola zlyhala | — |
+| [2026-12-04 11:14](checks/2026-12.md#sk-banskabystrica-vzn-20261204t111411z) | banskabystrica-vzn | 17 | 0 | 0 | 0 | 152 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 11:13](checks/2026-12.md#sk-zilina-vzn-20261204t111305z) | zilina-vzn | 57 | 0 | 0 | 0 | 154 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 11:04](checks/2026-12.md#sk-slov-lex-zz-20261204t110444z) | slov-lex-zz | 459 | 0 | 0 | 0 | 136 (0) | kontrola zlyhala | — |
+| [2026-12-04 10:14](checks/2026-12.md#sk-banskabystrica-vzn-20261204t101445z) | banskabystrica-vzn | 17 | 0 | 0 | 0 | 152 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 10:13](checks/2026-12.md#sk-zilina-vzn-20261204t101341z) | zilina-vzn | 57 | 0 | 0 | 0 | 154 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 10:05](checks/2026-12.md#sk-slov-lex-zz-20261204t100527z) | slov-lex-zz | 459 | 0 | 0 | 0 | 136 (0) | kontrola zlyhala | — |
+| [2026-12-04 09:13](checks/2026-12.md#sk-banskabystrica-vzn-20261204t091350z) | banskabystrica-vzn | 17 | 0 | 0 | 0 | 152 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 09:12](checks/2026-12.md#sk-zilina-vzn-20261204t091245z) | zilina-vzn | 57 | 0 | 0 | 0 | 154 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 09:04](checks/2026-12.md#sk-slov-lex-zz-20261204t090439z) | slov-lex-zz | 459 | 0 | 0 | 0 | 136 (0) | kontrola zlyhala | — |
+| [2026-12-04 08:14](checks/2026-12.md#sk-banskabystrica-vzn-20261204t081410z) | banskabystrica-vzn | 17 | 0 | 0 | 0 | 152 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 08:13](checks/2026-12.md#sk-zilina-vzn-20261204t081304z) | zilina-vzn | 57 | 0 | 0 | 0 | 154 (0) | kontrola zlyhala `publish-lag` | — |
+| [2026-12-04 08:04](checks/2026-12.md#sk-slov-lex-zz-20261204t080438z) | slov-lex-zz | 459 | 0 | 1 | 0 | 136 (0) | kontrola zlyhala | — |
 | [2026-12-04 05:33](checks/2026-12.md#sk-nitra-vzn-20261204t053359z) | nitra-vzn | 128 | 0 | 0 | 0 | 3 (0) | bez zmeny | — |
 | [2026-12-04 05:33](checks/2026-12.md#sk-banskabystrica-vzn-20261204t053341z) | banskabystrica-vzn | 17 | 0 | 0 | 0 | 152 (0) | kontrola zlyhala `publish-lag` | — |
 | [2026-12-04 05:32](checks/2026-12.md#sk-zilina-vzn-20261204t053216z) | zilina-vzn | 57 | 0 | 0 | 0 | 154 (0) | kontrola zlyhala `publish-lag` | — |
