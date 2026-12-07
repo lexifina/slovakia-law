@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T05:37:17Z",
+ "generated": "2026-12-07T15:57:14Z",
  "latest": {
   "banskabystrica-vzn|slovakia/national/acts": {
-   "attempt": 1,
+   "attempt": 8,
    "audit": null,
    "census": {
     "current": 82,
@@ -15,11 +15,11 @@
     "repo": 86,
     "source_in_scope": 234
    },
-   "check_id": "sk-banskabystrica-vzn-20261207T053442Z",
+   "check_id": "sk-banskabystrica-vzn-20261207T152923Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
    "error": "UnicodeEncodeError: 'ascii' codec can't encode character '\\u010d' in position 17: ordinal not in range(128)",
-   "finished": "2026-12-07T05:34:59Z",
+   "finished": "2026-12-07T15:40:43Z",
    "flags": [
     {
      "detail": "151 records new or changed in the register over 7 days ago are not here yet",
@@ -44,7 +44,7 @@
    },
    "snapshot": "2026-12-02",
    "source": "banskabystrica-vzn",
-   "started": "2026-12-07T05:34:42Z",
+   "started": "2026-12-07T15:29:23Z",
    "unexplained": 0,
    "update": {},
    "verify": null
@@ -314,7 +314,7 @@
    }
   },
   "slov-lex-zz|slovakia/national/acts": {
-   "attempt": 1,
+   "attempt": 8,
    "audit": null,
    "census": {
     "current": 25771,
@@ -327,11 +327,11 @@
     "repo": 25809,
     "source_in_scope": 25910
    },
-   "check_id": "sk-slov-lex-zz-20261207T052123Z",
+   "check_id": "sk-slov-lex-zz-20261207T150510Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
    "error": "RuntimeError: stale HEAD on 3 file(s) this batch touched, e.g. ['zz/2019/478/clanok-1.md', 'zz/2019/478/clanok-2.md', 'zz/2019/478/zaver.md']: restate the in-force text after an older version (global-law check 11)",
-   "finished": "2026-12-07T05:29:46Z",
+   "finished": "2026-12-07T15:20:32Z",
    "flags": [],
    "gap": 139,
    "note": "731 unnumbered items at Slov-Lex (368 Redakčné oznámenie, 181 Oznámenie, 90 Uznesenie, 68 Opatrenie, 11 (Ostatné), 5 Nález, 3 Rozkaz, 2 Rozhodnutie, 1 Štatút, 1 Postup, 1 Poriadok; numbered by part, e.g. c40-o4/1989 Zb.) are outside this repository's numbered layout (<year>/<number>/): not counted as gaps; 79 held acts the search list shows newer or ended are current by the act's own version list on Slov-Lex, which the builder reads (a version with the same text, or no end there)",
@@ -351,7 +351,7 @@
    },
    "snapshot": "2026-12-04",
    "source": "slov-lex-zz",
-   "started": "2026-12-07T05:21:23Z",
+   "started": "2026-12-07T15:05:10Z",
    "unexplained": 0,
    "update": {
     "added": 30,
@@ -361,9 +361,31 @@
    "verify": null
   },
   "zilina-vzn|slovakia/national/acts": {
-   "attempt": 1,
-   "audit": null,
+   "attempt": 8,
+   "audit": {
+    "match_neither": 0,
+    "match_new": 2,
+    "match_old": 0,
+    "method": "the VZN's own page on the city's site (Source:) must link the document held here (its file name); the check reads the city's register service",
+    "rows": [
+     {
+      "id": "VZN 5/2012 (Žilina)",
+      "published": false,
+      "read": "https://zilina.sk/mesto-zilina/sprava-mesta/legislativa/vseobecne-zavazne-nariadenia/detail/vseobecne-zavazne-nariadenie-c-5-2012-zrusene-ktorym-sa-urcuju-podmienky-predaja-vyrobkov-a-poskytovania-sluzieb-na-trhovych-miestach-v-meste-zilina/",
+      "verdict": "match_new"
+     },
+     {
+      "id": "VZN 6/2004 (Žilina)",
+      "published": false,
+      "read": "https://zilina.sk/mesto-zilina/sprava-mesta/legislativa/vseobecne-zavazne-nariadenia/detail/vseobecne-zavazne-nariadenie-c-6-2004-zrusene-o-dani-za-ubytovanie/",
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 2,
+    "unread": 0
+   },
    "census": {
+    "checked": 13,
     "current": 366,
     "gone": 0,
     "held": 388,
@@ -374,26 +396,26 @@
     "repo": 388,
     "source_in_scope": 520
    },
-   "check_id": "sk-zilina-vzn-20261207T053335Z",
+   "check_id": "sk-zilina-vzn-20261207T152032Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
-   "error": "UnicodeEncodeError: 'ascii' codec can't encode character '\\u010d' in position 36: ordinal not in range(128)",
-   "finished": "2026-12-07T05:34:42Z",
+   "error": null,
+   "finished": "2026-12-07T15:29:23Z",
    "flags": [
     {
-     "detail": "124 records new or changed in the register over 7 days ago are not here yet",
+     "detail": "124 items new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
    "gap": 154,
-   "note": "the register lists 587 records; not law here and not counted as gaps: 56 drafts (Návrh ...), 2 with no number; 9 records repeat a number already listed (the first is kept)",
-   "outcome": "failed",
+   "note": "the register lists 587 records; not law here and not counted as gaps: 56 drafts (Návrh ...), 2 with no number; 9 records repeat a number already listed (the first is kept); publishing stopped after 0 commits (the city's collector stopped: SystemExit: C: below 10 GB free: no new downloads); the rest waits for the next check",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 57,
+   "requests": 28,
    "runner": "lawwatch slovakia (c8711dc275)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -403,10 +425,23 @@
    },
    "snapshot": "2026-11-27",
    "source": "zilina-vzn",
-   "started": "2026-12-07T05:33:35Z",
+   "started": "2026-12-07T15:20:32Z",
    "unexplained": 0,
-   "update": {},
-   "verify": null
+   "update": {
+    "document_bytes": 0,
+    "stopped": 1
+   },
+   "verify": {
+    "cycle_days": 30,
+    "examples": [],
+    "folders_held": 381,
+    "identical": 13,
+    "method": "a rotating sweep (a thirtieth of the VZN folders a check): the document each was published from (Text-source), read again from the city, against vzn.<ext> at the tip, byte for byte",
+    "ok": true,
+    "unread": 0,
+    "versions_checked": 13,
+    "versions_differ": 0
+   }
   }
  },
  "schema": "lexifina-check/1"

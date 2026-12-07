@@ -7,7 +7,7 @@
   "acts": 27090,
   "by_status": {
    "current": 0,
-   "pending-change": 116,
+   "pending-change": 124,
    "stale": 27090,
    "unverified": 0,
    "source-unavailable": 0
@@ -39,8 +39,8 @@
    "source": "zilina-vzn",
    "name": "Žilina: register of generally binding regulations (VZN)",
    "state": "available",
-   "last_successful_check": "2026-11-25",
-   "last_successful_contact": "2026-11-25"
+   "last_successful_check": "2026-12-07",
+   "last_successful_contact": "2026-12-07"
   },
   {
    "source": "banskabystrica-vzn",

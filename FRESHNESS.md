@@ -28,8 +28,9 @@ Ako global-law meria, nakoľko je aktuálna každá krajina: [global-law FRESHNE
 
 ### Žilina: register všeobecne záväzných nariadení (VZN) · `slovakia/national/acts`
 
-- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-11-25 05:34 UTC**.
+- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-12-07 15:29 UTC**.
 - Predpisy uložené tu: 388; aktuálne podľa zdroja: 366; v zdroji zmenené od verzie uloženej tu: 22; už nie sú v zdroji: 0.
+- S prameňom porovnané pri tomto čítaní: 13 z 388 predpisov v repozitári; ostatné sa pri tomto čítaní neporovnávali (pozri poznámku kontroly).
 - Nezverejnené: 154 (v zdroji zmenené od verzie uloženej tu: 22, zdroj ešte nezverejnil jeho text: 1, nové v zdroji, tu ešte nezverejnené: 102, zadržané kontrolou: 29); bez dôvodu: 0.
 
 ### Banská Bystrica: register všeobecne záväzných nariadení (VZN) · `slovakia/national/acts`
