@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Slovakia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 11:14 UTC, Banská Bystrica: register of generally binding regulations (VZN): 12 addresses read; 0 added, 0 changed, 0 removed; no change; 152 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-10 15:13 UTC, Slov-Lex: Collection of Laws (Zbierka zákonov): 473 addresses read; 0 added, 0 changed, 0 removed; the check failed; 146 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -23,6 +23,10 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-10 15:04](checks/2026-12.md#sk-slov-lex-zz-20261210t150441z) | slov-lex-zz | 473 | 0 | 0 | 0 | 146 (0) | the check failed | — |
+| [2026-12-10 14:04](checks/2026-12.md#sk-slov-lex-zz-20261210t140445z) | slov-lex-zz | 473 | 0 | 0 | 0 | 146 (0) | the check failed | — |
+| [2026-12-10 13:04](checks/2026-12.md#sk-slov-lex-zz-20261210t130450z) | slov-lex-zz | 473 | 0 | 0 | 0 | 146 (0) | the check failed | — |
+| [2026-12-10 12:05](checks/2026-12.md#sk-slov-lex-zz-20261210t120530z) | slov-lex-zz | 473 | 0 | 0 | 0 | 146 (0) | the check failed | — |
 | [2026-12-10 11:14](checks/2026-12.md#sk-banskabystrica-vzn-20261210t111436z) | banskabystrica-vzn | 12 | 0 | 0 | 0 | 152 (0) | no change `publish-lag` | — |
 | [2026-12-10 11:13](checks/2026-12.md#sk-zilina-vzn-20261210t111357z) | zilina-vzn | 28 | 0 | 0 | 0 | 154 (0) | no change `publish-lag` | — |
 | [2026-12-10 11:03](checks/2026-12.md#sk-slov-lex-zz-20261210t110355z) | slov-lex-zz | 473 | 0 | 0 | 0 | 146 (0) | the check failed | — |

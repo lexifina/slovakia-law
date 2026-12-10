@@ -6,7 +6,7 @@
 
 Ako global-law monitoruje všetky krajiny: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Táto stránka robí to isté len pre Slovensko: každé čítanie oficiálneho zdroja, kedy prebehlo a čo z neho vyplynulo (pridané, zmenené a zrušené predpisy). Strojovo čitateľná podoba je v [data/checks/](../data/checks/) (JSON Lines, schéma `lexifina-check/1`), v `git log` ako commity `Kind: check` a po mesiacoch v [checks/](checks/).
 
-**Posledná kontrola:** 2026-12-10 11:14 UTC, Banská Bystrica: register všeobecne záväzných nariadení (VZN): prečítané adresy: 12; pridané 0, zmenené 0, zrušené 0; bez zmeny; nezverejnené 152, z toho bez dôvodu 0. Príznaky: `publish-lag`.
+**Posledná kontrola:** 2026-12-10 15:13 UTC, Slov-Lex: Zbierka zákonov: prečítané adresy: 473; pridané 0, zmenené 0, zrušené 0; kontrola zlyhala; nezverejnené 146, z toho bez dôvodu 0.
 
 ## Zdroje
 
@@ -23,6 +23,10 @@ Ako global-law monitoruje všetky krajiny: [global-law monitoring/](https://gith
 
 | Začiatok (UTC) | Zdroj | Prečítané | Pridané | Zmenené | Zrušené | Nezverejnené (bez dôvodu) | Výsledok | Commity |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-10 15:04](checks/2026-12.md#sk-slov-lex-zz-20261210t150441z) | slov-lex-zz | 473 | 0 | 0 | 0 | 146 (0) | kontrola zlyhala | — |
+| [2026-12-10 14:04](checks/2026-12.md#sk-slov-lex-zz-20261210t140445z) | slov-lex-zz | 473 | 0 | 0 | 0 | 146 (0) | kontrola zlyhala | — |
+| [2026-12-10 13:04](checks/2026-12.md#sk-slov-lex-zz-20261210t130450z) | slov-lex-zz | 473 | 0 | 0 | 0 | 146 (0) | kontrola zlyhala | — |
+| [2026-12-10 12:05](checks/2026-12.md#sk-slov-lex-zz-20261210t120530z) | slov-lex-zz | 473 | 0 | 0 | 0 | 146 (0) | kontrola zlyhala | — |
 | [2026-12-10 11:14](checks/2026-12.md#sk-banskabystrica-vzn-20261210t111436z) | banskabystrica-vzn | 12 | 0 | 0 | 0 | 152 (0) | bez zmeny `publish-lag` | — |
 | [2026-12-10 11:13](checks/2026-12.md#sk-zilina-vzn-20261210t111357z) | zilina-vzn | 28 | 0 | 0 | 0 | 154 (0) | bez zmeny `publish-lag` | — |
 | [2026-12-10 11:03](checks/2026-12.md#sk-slov-lex-zz-20261210t110355z) | slov-lex-zz | 473 | 0 | 0 | 0 | 146 (0) | kontrola zlyhala | — |
