@@ -28,14 +28,16 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Žilina: register of generally binding regulations (VZN) · `slovakia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-07 15:29 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-10 11:14 UTC**.
 - Acts held here: 388; current at the source: 366; changed at the source since the version held here: 22; no longer at the source: 0.
+- Compared with the source in this read: 13 of the 388 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 154 (changed at the source since the version held here: 22, the source has not published its text yet: 1, new at the source, not published here yet: 102, held by a check: 29); with no reason: 0.
 
 ### Banská Bystrica: register of generally binding regulations (VZN) · `slovakia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-11-23 17:18 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-10 11:14 UTC**.
 - Acts held here: 86; current at the source: 82; changed at the source since the version held here: 4; no longer at the source: 0.
+- Compared with the source in this read: 3 of the 86 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 152 (changed at the source since the version held here: 4, new at the source, not published here yet: 147, held by a check: 1); with no reason: 0.
 
 ### Nitra: register of generally binding regulations (VZN) · `slovakia/national/acts`
