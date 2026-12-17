@@ -10,8 +10,9 @@ the trailer, not the commit date, is the source of truth). The text in force on 
 it. Changes published but not yet in force would be on the branch "buduce"; a date after today reads from there.
 Standard library only.
 
-The election act moved from volebny-zakon/ to zz/2014/volebny-zakon/ on 2026-12-17 (MOVED below): it is named by
-either, and commits before the move are read at the old folder. Other acts are named by their folder, as before.
+The election act (180/2014 Z. z.) moved from volebny-zakon/ to zz/2014/180/ on 2026-12-17, by way of
+zz/2014/volebny-zakon/ (MOVED below): it is named by any of the three, and commits before the move are read at the
+old folder. Other acts are named by their folder, as before.
 """
 import datetime as dt
 import re
@@ -69,15 +70,15 @@ def file_for(act: str, key: str) -> str:
     return key if key.endswith('.md') else f'{key}.md'
 
 
-# {act id (its folder before the move of 2026-12-17): its folder now}
-MOVED = {'volebny-zakon': 'zz/2014/volebny-zakon'}
+# {act id (its folder before 2026-12-17): every folder it has had since, the folder now first}
+MOVED = {'volebny-zakon': ['zz/2014/180', 'zz/2014/volebny-zakon']}
 
 
 def folders(act: str) -> tuple[str, list[str]]:
-    """(the act's id, every folder it has had: its folder now first, then its old one)."""
+    """(the act's id, every folder it has had: its folder now first, then its old ones)."""
     act = act.strip('/')
-    act = next((k for k, v in MOVED.items() if v == act), act)
-    return act, ([MOVED[act], act] if act in MOVED else [act])
+    act = next((k for k, v in MOVED.items() if act in v), act)
+    return act, ([*MOVED[act], act] if act in MOVED else [act])
 
 
 def folder_at(commit: str, dirs: list[str]) -> str:
