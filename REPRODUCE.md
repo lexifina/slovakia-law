@@ -38,7 +38,7 @@ legal information system of the Ministry of Justice of the Slovak Republic, thro
 | Act | Title | Folder | Versions | In force from | Files today |
 | --- | --- | --- | ---: | --- | ---: |
 | 460/1992 Zb. | Ústava Slovenskej republiky | `ustava/` | 28 | 1992-10-01 to 2025-11-01 | 179 |
-| 180/2014 Z. z. | Zákon o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov | `zz/2014/volebny-zakon/` | 21 | 2014-07-01 to 2026-06-01 | 239 |
+| 180/2014 Z. z. | Zákon o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov | `zz/2014/180/` | 21 | 2014-07-01 to 2026-06-01 | 239 |
 
 The data was retrieved on 2026-10-28, at most four requests at a time and a request started at most every 0.5
 seconds, with the user agent `lexifina-watch/1.0 (+https://lexifina.com/watch; corpus@lexifina.com)`. The static mirror
@@ -76,7 +76,7 @@ It ran with Python 3.12.10, lxml 6.1.3 and git version 2.46.0.windows.1 on Windo
 Everything below is done by `tools/build.py`, deterministically.
 
 - **Text.** Each act is a folder. Each article or section is one file named after Slov-Lex's element identifier:
-  `ustavnyclanok-7` is `ustava/cl-007.md`, `paragraf-14a` is `zz/2014/volebny-zakon/par-014a.md`, and an article of an act
+  `ustavnyclanok-7` is `ustava/cl-007.md`, `paragraf-14a` is `zz/2014/180/par-014a.md`, and an article of an act
   that holds no sections (Čl. II to Čl. VI of Act 180/2014, which amend other acts or set its commencement) is
   `clanok-2.md`. The headings of the parts (hlava, časť, oddiel, the groups of sections and Čl. I) that begin with a
   provision are `##` lines at the top of its file; the provision's designation and heading are the `#` line; each
