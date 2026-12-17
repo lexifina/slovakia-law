@@ -12,7 +12,7 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Slov-Lex: Collection of Laws (Zbierka zákonov)](https://www.slov-lex.sk/ezbierky/pravne-predpisy) | `zz/`, `zb/`, `constitution/ustava/`, `volebny-zakon/` | daily | 2026-11-23 16:36 UTC | the check failed | watched: Slov-Lex has no open-data feed, RSS or ELI list; this is the list behind its own search |
+| [Slov-Lex: Collection of Laws (Zbierka zákonov)](https://www.slov-lex.sk/ezbierky/pravne-predpisy) | `zz/`, `zb/`, `constitution/ustava/` | daily | 2026-11-23 16:36 UTC | the check failed | watched: Slov-Lex has no open-data feed, RSS or ELI list; this is the list behind its own search |
 | [Slov-Lex: Register of measures (Register opatrení)](https://www.slov-lex.sk/ezbierky/chronologicky-register-opatreni) | `ro/` | daily | 2026-12-17 05:24 UTC | no change | watched |
 | [Bratislava: register of generally binding regulations (VZN)](https://bratislava.sk/vzn) | `local/bratislava/` | daily | 2026-12-17 05:24 UTC | no change | watched |
 | [Žilina: register of generally binding regulations (VZN)](https://zilina.sk/mesto-zilina/sprava-mesta/legislativa/vseobecne-zavazne-nariadenia/) | `local/zilina/` | daily | 2026-12-10 11:14 UTC | the check failed | watched |

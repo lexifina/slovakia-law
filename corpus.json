@@ -5844,7 +5844,7 @@
   "in_force_trailer": "In-force",
   "record_to": "2026-11-02",
   "citation": {
-    "file": "([a-z0-9-]+)/(?:cl|par)-0*([0-9]+[a-z]*)(?:-dup[0-9]+)?\\.md",
+    "file": "((?:zz/2014/(?=volebny-zakon/))?[a-z0-9-]+)/(?:cl|par)-0*([0-9]+[a-z]*)(?:-dup[0-9]+)?\\.md",
     "cites": "(čl\\.|článk[a-z]*|§) ?{n}([^0-9a-z]|$)"
   },
   "label": "Slovakia",

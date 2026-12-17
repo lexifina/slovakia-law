@@ -150,7 +150,7 @@ It ran with {pyv}, lxml {lxmlv} and {gitv} on Windows 11. No network service oth
 Everything below is done by `tools/build.py`, deterministically.
 
 - **Text.** Each act is a folder. Each article or section is one file named after Slov-Lex's element identifier:
-  `ustavnyclanok-7` is `ustava/cl-007.md`, `paragraf-14a` is `volebny-zakon/par-014a.md`, and an article of an act
+  `ustavnyclanok-7` is `ustava/cl-007.md`, `paragraf-14a` is `zz/2014/volebny-zakon/par-014a.md`, and an article of an act
   that holds no sections (Čl. II to Čl. VI of Act 180/2014, which amend other acts or set its commencement) is
   `clanok-2.md`. The headings of the parts (hlava, časť, oddiel, the groups of sections and Čl. I) that begin with a
   provision are `##` lines at the top of its file; the provision's designation and heading are the `#` line; each

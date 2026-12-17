@@ -7,7 +7,7 @@ This is the plan for this repository, part by part, with what is published so fa
 | Part | Will be in | Weight | Progress | How | Status |
 | --- | --- | ---: | --- | --- | --- |
 | **Primary legislation** | | | | | |
-| Constitution and constitutional acts | constitution/ustava/, volebny-zakon/; constitutional acts in zz/ and zb/ | 8.0% | 64 of 154 acts · 41.6% | the consolidated text of every version, credited to the amending act | collecting |
+| Constitution and constitutional acts | constitution/ustava/, zz/2014/volebny-zakon/; constitutional acts in zz/ and zb/ | 8.0% | 64 of 154 acts · 41.6% | the consolidated text of every version, credited to the amending act | collecting |
 | Laws, legislative measures and decrees (in force and repealed) | zz/<year>/<number>/ (from 1993), zb/<year>/<number>/ (1918-1992) | 25.0% | 1,641 of 6,471 acts · 25.4% | Slov-Lex: every dated version of each act, then its repeal | collecting |
 | Every consolidated version of each act | one commit per version, in the act's folder | 12.0% | 5,864 versions; target: Slov-Lex version lists being read (5,953 of 25,891) | each version credited to the act Slov-Lex names for it; earlier versions of the acts held as their current version follow | collecting |
 | **Secondary legislation** | | | | | |

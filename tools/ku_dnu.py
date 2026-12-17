@@ -9,6 +9,9 @@ Each commit carries the day its change took effect in an `In-force:` trailer (gi
 the trailer, not the commit date, is the source of truth). The text in force on a day is the last commit on or before
 it. Changes published but not yet in force would be on the branch "buduce"; a date after today reads from there.
 Standard library only.
+
+The election act moved from volebny-zakon/ to zz/2014/volebny-zakon/ on 2026-12-17 (MOVED below): it is named by
+either, and commits before the move are read at the old folder. Other acts are named by their folder, as before.
 """
 import datetime as dt
 import re
@@ -20,10 +23,10 @@ def git(*args: str) -> str:
     return subprocess.run(['git', *args], capture_output=True, text=True, encoding='utf-8', check=True).stdout
 
 
-def order(path: str) -> tuple:
+def order(path: str, folder: str = '') -> tuple:
     """The order of the act's files: opening, articles or sections by number, articles of the act, closing words,
     annexes, footnotes."""
-    name = path.split('/', 1)[1][:-3]
+    name = (path[len(folder) + 1:] if folder else path.split('/', 1)[1])[:-3]
     if name == 'uvod':
         return (0, 0, '', '')
     m = re.fullmatch(r'(cl|par)-(\d+)([a-z]*)(.*)', name)
@@ -66,9 +69,25 @@ def file_for(act: str, key: str) -> str:
     return key if key.endswith('.md') else f'{key}.md'
 
 
-def commit_on(day: str, act: str) -> str:
+# {act id (its folder before the move of 2026-12-17): its folder now}
+MOVED = {'volebny-zakon': 'zz/2014/volebny-zakon'}
+
+
+def folders(act: str) -> tuple[str, list[str]]:
+    """(the act's id, every folder it has had: its folder now first, then its old one)."""
+    act = act.strip('/')
+    act = next((k for k, v in MOVED.items() if v == act), act)
+    return act, ([MOVED[act], act] if act in MOVED else [act])
+
+
+def folder_at(commit: str, dirs: list[str]) -> str:
+    """The folder the act has in that commit."""
+    return next((d for d in dirs if git('ls-tree', '--name-only', commit, d).strip()), dirs[0])
+
+
+def commit_on(day: str, dirs: list[str]) -> str:
     branch = 'buduce' if day > dt.date.today().isoformat() and git('branch', '--list', 'buduce').strip() else 'main'
-    out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', act)
+    out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', *dirs)
     for line in out.splitlines():
         h, _, d = line.partition('\t')
         if d.strip() and d.strip() <= day:
@@ -80,22 +99,23 @@ def main():
     sys.stdout.reconfigure(encoding='utf-8')
     if len(sys.argv) < 3:
         sys.exit(__doc__)
-    day, act = sys.argv[1], sys.argv[2]
+    day, (act, dirs) = sys.argv[1], folders(sys.argv[2])
     dt.date.fromisoformat(day)
-    commit = commit_on(day, act)
+    commit = commit_on(day, dirs)
     if not commit:
         sys.exit(f'{act} is not in the record on {day}.')
+    folder = folder_at(commit, dirs)
     if len(sys.argv) > 3:
         name = file_for(act, sys.argv[3])
         try:
-            sys.stdout.write(git('show', f'{commit}:{act}/{name}'))
+            sys.stdout.write(git('show', f'{commit}:{folder}/{name}'))
         except subprocess.CalledProcessError:
-            sys.exit(f'{act}/{name} was not in the text on {day}.')
+            sys.exit(f'{folder}/{name} was not in the text on {day}.')
         return
-    files = [f for f in git('ls-tree', '-r', '--name-only', commit, f'{act}/').split('\n')
+    files = [f for f in git('ls-tree', '-r', '--name-only', commit, f'{folder}/').split('\n')
              if f.endswith('.md') and not f.endswith('/README.md')]
     rank = {f: i for i, f in enumerate(source_order(commit, act))}
-    for f in sorted(files, key=lambda f: (0, rank[f], ()) if f in rank else (1, 0, order(f))):
+    for f in sorted(files, key=lambda f: (0, rank[f], ()) if f in rank else (1, 0, order(f, folder))):
         sys.stdout.write(git('show', f'{commit}:{f}') + '\n')
 
 

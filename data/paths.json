@@ -4,7 +4,7 @@
 "note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. Ids not placed by the rule keep their folder.",
 "paths": {
 "ustava": "constitution/ustava",
-"volebny-zakon": "volebny-zakon",
+"volebny-zakon": "zz/2014/volebny-zakon",
 "zb-1918-49": "zb/1918/49",
 "zb-1919-187": "zb/1919/187",
 "zb-1945-10": "zb/1945/10",
