@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T05:24:48Z",
+ "generated": "2026-12-20T16:57:49Z",
  "latest": {
   "banskabystrica-vzn|slovakia/national/acts": {
-   "attempt": 1,
+   "attempt": 4,
    "audit": null,
    "census": {
     "current": 82,
@@ -15,11 +15,11 @@
     "repo": 86,
     "source_in_scope": 236
    },
-   "check_id": "sk-banskabystrica-vzn-20261220T052213Z",
+   "check_id": "sk-banskabystrica-vzn-20261220T165732Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
    "error": "UnicodeEncodeError: 'ascii' codec can't encode character '\\u010d' in position 17: ordinal not in range(128)",
-   "finished": "2026-12-20T05:22:30Z",
+   "finished": "2026-12-20T16:57:47Z",
    "flags": [
     {
      "detail": "151 records new or changed in the register over 7 days ago are not here yet",
@@ -44,7 +44,7 @@
    },
    "snapshot": "2026-12-18",
    "source": "banskabystrica-vzn",
-   "started": "2026-12-20T05:22:13Z",
+   "started": "2026-12-20T16:57:32Z",
    "unexplained": 0,
    "update": {},
    "verify": null
@@ -321,7 +321,7 @@
    }
   },
   "slov-lex-zz|slovakia/national/acts": {
-   "attempt": 1,
+   "attempt": 4,
    "audit": null,
    "census": {
     "current": 25754,
@@ -334,11 +334,11 @@
     "repo": 25809,
     "source_in_scope": 25948
    },
-   "check_id": "sk-slov-lex-zz-20261220T051043Z",
+   "check_id": "sk-slov-lex-zz-20261220T164844Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
    "error": "RuntimeError: stale HEAD on 3 file(s) this batch touched, e.g. ['zz/2019/478/clanok-1.md', 'zz/2019/478/clanok-2.md', 'zz/2019/478/zaver.md']: restate the in-force text after an older version (global-law check 11)",
-   "finished": "2026-12-20T05:18:18Z",
+   "finished": "2026-12-20T16:56:23Z",
    "flags": [
     {
      "detail": "1 items new or changed at the source over 7 days ago are not here yet",
@@ -363,7 +363,7 @@
    },
    "snapshot": "2026-12-19",
    "source": "slov-lex-zz",
-   "started": "2026-12-20T05:10:43Z",
+   "started": "2026-12-20T16:48:44Z",
    "unexplained": 0,
    "update": {
     "added": 40,
@@ -373,7 +373,7 @@
    "verify": null
   },
   "zilina-vzn|slovakia/national/acts": {
-   "attempt": 1,
+   "attempt": 4,
    "audit": null,
    "census": {
     "current": 366,
@@ -386,11 +386,11 @@
     "repo": 388,
     "source_in_scope": 524
    },
-   "check_id": "sk-zilina-vzn-20261220T052109Z",
+   "check_id": "sk-zilina-vzn-20261220T165623Z",
    "commits": null,
    "corpus": "slovakia/national/acts",
    "error": "UnicodeEncodeError: 'ascii' codec can't encode character '\\u010d' in position 36: ordinal not in range(128)",
-   "finished": "2026-12-20T05:22:13Z",
+   "finished": "2026-12-20T16:57:32Z",
    "flags": [
     {
      "detail": "124 records new or changed in the register over 7 days ago are not here yet",
@@ -415,7 +415,7 @@
    },
    "snapshot": "2026-12-18",
    "source": "zilina-vzn",
-   "started": "2026-12-20T05:21:09Z",
+   "started": "2026-12-20T16:56:23Z",
    "unexplained": 0,
    "update": {},
    "verify": null
