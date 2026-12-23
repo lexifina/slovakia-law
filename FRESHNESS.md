@@ -10,18 +10,18 @@ Ako global-law meria, nakoľko je aktuálna každá krajina: [global-law FRESHNE
 
 - Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-11-23 16:36 UTC**.
 - Predpisy uložené tu: 25 809; aktuálne podľa zdroja: 25 754; v zdroji zmenené od verzie uloženej tu: 55; už nie sú v zdroji: 0.
-- Nezverejnené: 207 (v zdroji zmenené od verzie uloženej tu: 54, zadržané kontrolou: 51, účinné neskôr: 77, nové v zdroji, tu ešte nezverejnené: 25); bez dôvodu: 0.
+- Nezverejnené: 218 (v zdroji zmenené od verzie uloženej tu: 54, zadržané kontrolou: 51, účinné neskôr: 87, nové v zdroji, tu ešte nezverejnené: 26); bez dôvodu: 0.
 
 ### Slov-Lex: Register opatrení · `slovakia/national/acts`
 
-- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-12-22 05:25 UTC**.
+- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-12-23 05:25 UTC**.
 - Predpisy uložené tu: 369; aktuálne podľa zdroja: 369; v zdroji zmenené od verzie uloženej tu: 0; už nie sú v zdroji: 0.
 - S prameňom porovnané pri tomto čítaní: 53 z 369 predpisov v repozitári; ostatné sa pri tomto čítaní neporovnávali (pozri poznámku kontroly).
 - Nezverejnené: 6 (krok zlyhal: 2, účinné neskôr: 4); bez dôvodu: 0.
 
 ### Bratislava: register všeobecne záväzných nariadení (VZN) · `slovakia/national/acts`
 
-- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-12-22 05:26 UTC**.
+- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-12-23 05:26 UTC**.
 - Predpisy uložené tu: 325; aktuálne podľa zdroja: 322; v zdroji zmenené od verzie uloženej tu: 3; už nie sú v zdroji: 0.
 - S prameňom porovnané pri tomto čítaní: 9 z 325 predpisov v repozitári; ostatné sa pri tomto čítaní neporovnávali (pozri poznámku kontroly).
 - Nezverejnené: 37 (v zdroji zmenené od verzie uloženej tu: 3, nové v zdroji, tu ešte nezverejnené: 32, účinné neskôr: 2); bez dôvodu: 0.
@@ -40,7 +40,7 @@ Ako global-law meria, nakoľko je aktuálna každá krajina: [global-law FRESHNE
 
 ### Nitra: register všeobecne záväzných nariadení (VZN) · `slovakia/national/acts`
 
-- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-12-22 05:29 UTC**.
+- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-12-23 05:30 UTC**.
 - Predpisy uložené tu: 113; aktuálne podľa zdroja: 113; v zdroji zmenené od verzie uloženej tu: 0; už nie sú v zdroji: 0.
 - S prameňom porovnané pri tomto čítaní: 4 z 113 predpisov v repozitári; ostatné sa pri tomto čítaní neporovnávali (pozri poznámku kontroly).
 - Nezverejnené: 3 (zadržané kontrolou: 3); bez dôvodu: 0.
