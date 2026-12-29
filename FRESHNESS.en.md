@@ -9,15 +9,15 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 ### Slov-Lex: Collection of Laws (Zbierka zákonov) · `slovakia/national/acts`
 
 - The official source last read and every act held here checked against it: **2026-11-23 16:36 UTC**.
-- Acts held here: 25 809; current at the source: 25 752; changed at the source since the version held here: 57; no longer at the source: 0.
-- Not published: 220 (changed at the source since the version held here: 56, held by a check: 51, in force later: 87, new at the source, not published here yet: 26); with no reason: 0.
+- Acts held here: 25 809; current at the source: 25 750; changed at the source since the version held here: 59; no longer at the source: 0.
+- Not published: 242 (changed at the source since the version held here: 58, held by a check: 51, in force later: 104, new at the source, not published here yet: 29); with no reason: 0.
 
 ### Slov-Lex: Register of measures (Register opatrení) · `slovakia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-26 21:21 UTC**.
-- Acts held here: 369; current at the source: 369; changed at the source since the version held here: 0; no longer at the source: 0.
-- Compared with the source in this read: 53 of the 369 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 6 (a step failed: 2, in force later: 4); with no reason: 0.
+- The official source last read and every act held here checked against it: **2026-12-29 05:25 UTC**.
+- Acts held here: 370; current at the source: 370; changed at the source since the version held here: 0; no longer at the source: 0.
+- Compared with the source in this read: 53 of the 370 acts held here; the others were not compared in this read (see the check's note).
+- Not published: 8 (a step failed: 2, in force later: 6); with no reason: 0.
 
 ### Bratislava: register of generally binding regulations (VZN) · `slovakia/national/acts`
 
@@ -38,7 +38,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Nitra: register of generally binding regulations (VZN) · `slovakia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-26 21:25 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-29 05:29 UTC**.
 - Acts held here: 113; current at the source: 113; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 4 of the 113 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 3 (held by a check: 3); with no reason: 0.
