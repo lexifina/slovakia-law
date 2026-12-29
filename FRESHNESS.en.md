@@ -9,8 +9,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 ### Slov-Lex: Collection of Laws (Zbierka zákonov) · `slovakia/national/acts`
 
 - The official source last read and every act held here checked against it: **2026-11-23 16:36 UTC**.
-- Acts held here: 25 809; current at the source: 25 750; changed at the source since the version held here: 59; no longer at the source: 0.
-- Not published: 242 (changed at the source since the version held here: 58, held by a check: 51, in force later: 104, new at the source, not published here yet: 29); with no reason: 0.
+- Acts held here: 25 809; current at the source: 25 751; changed at the source since the version held here: 58; no longer at the source: 0.
+- Not published: 241 (changed at the source since the version held here: 57, held by a check: 51, in force later: 104, new at the source, not published here yet: 29); with no reason: 0.
 
 ### Slov-Lex: Register of measures (Register opatrení) · `slovakia/national/acts`
 
