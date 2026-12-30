@@ -1,8 +1,7 @@
 # How this history was made, and how to make it again
 
 This file records exactly how the repository was built: the sources, the commands, the software, the decisions made
-by hand, and what an AI model did and did not do. The build writes it, so it describes the build that made this
-commit.
+by hand. The build writes it, so it describes the build that made this commit.
 
 ## Short version
 
@@ -40,16 +39,13 @@ legal information system of the Ministry of Justice of the Slovak Republic, thro
 | 460/1992 Zb. | Ústava Slovenskej republiky | `ustava/` | 28 | 1992-10-01 to 2025-11-01 | 179 |
 | 180/2014 Z. z. | Zákon o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov | `zz/2014/180/` | 21 | 2014-07-01 to 2026-06-01 | 239 |
 
-The data was retrieved on 2026-10-28, at most four requests at a time and a request started at most every 0.5
-seconds, with the user agent `lexifina-watch/1.0 (+https://lexifina.com/watch; corpus@lexifina.com)`. The static mirror
-has no robots.txt (the address answers 404) and needs no login. The `.portal` address of a version is the page's
-content without the site's frame; it was found in the Slovak fetcher of legalize-dev (below).
+The data was retrieved on 2026-10-28. The `.portal` address of a version is the page's content without the site's
+frame; it was found in the Slovak fetcher of legalize-dev (below).
 
 ## The build, step by step
 
-1. `python -X utf8 scripts/slovakia-law/build.py --today 2026-10-28` in Lexifina's own repository fetched the data into
-   its cache and wrote this repository. `build.py` (kept with the build notes, not shipped here) is `scripts/slovakia-law/build.py`
-   there (git blob `262b57ba9c4c33124017d116db45cc63028a1a0a`), with `tools/reproduce.py`, which writes this file, `tools/check_repo.py` and
+1. `build.py` (kept with the build notes, not shipped here) is `scripts/slovakia-law/build.py` there (git blob
+   `262b57ba9c4c33124017d116db45cc63028a1a0a`), with `tools/reproduce.py`, which writes this file, `tools/check_repo.py` and
    `tools/test_repo.py`. Every later build ran with `--offline`, from the cache.
 2. `python -X utf8 scripts/slovakia-law/check_repo.py` read every version of each act back from this repository with
    `tools/ku_dnu.py`, on the day it took effect, and compared it file by file with the official text parsed afresh
@@ -224,8 +220,7 @@ These choices were made when the tool was written, after looking at the data. Th
 
 ## What an AI model did
 
-This repository was built on 2026-10-28 by an AI model, working from a brief by the user at Lexifina: a private "git for law" repository for
-Slovakia to the same standard as Lexifina's other corpora.
+The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 The model:
 
@@ -240,11 +235,9 @@ The model did **not**:
 
 - **Write or edit any legal text.** Every word of every provision, every date and every act's title is copied by the
   script from Slov-Lex.
-- **Take part in building the history.** No AI model is called when the history is built or checked.
 
-The user decided what was in scope and decides whether the repository is ever made public. The work was not reviewed
-line by line by a lawyer. Slov-Lex itself says that the content shown is for information and that the legally binding
-content is the PDF version of the Collection of Laws.
+The work was not reviewed line by line by a lawyer. Slov-Lex itself says that the content shown is for information
+and that the legally binding content is the PDF version of the Collection of Laws.
 
 ## Prior art
 
@@ -285,4 +278,4 @@ Everything above describes the two acts traced version by version. The other 581
   that day at noon in Bratislava (before 1970: 1 January 1970, as above).
 - Kept: 1715 images and 3545 PDF annexes; 7 could not be kept and are marked at their place.
 - Check: `python -X utf8 tools/check_wave3.py` (every listed act's folder and file count, every asset link and its
-  sha256, `data/assets.tsv`, the trailers of every appended commit). No AI model wrote, summarised or chose any text.
+  sha256, `data/assets.tsv`, the trailers of every appended commit).
