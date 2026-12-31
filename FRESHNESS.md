@@ -9,15 +9,15 @@ Ako global-law meria, nakoľko je aktuálna každá krajina: [global-law FRESHNE
 ### Slov-Lex: Zbierka zákonov · `slovakia/national/acts`
 
 - Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-11-23 16:36 UTC**.
-- Predpisy uložené tu: 25 809; aktuálne podľa zdroja: 25 751; v zdroji zmenené od verzie uloženej tu: 58; už nie sú v zdroji: 0.
-- Nezverejnené: 241 (v zdroji zmenené od verzie uloženej tu: 57, zadržané kontrolou: 51, účinné neskôr: 104, nové v zdroji, tu ešte nezverejnené: 29); bez dôvodu: 0.
+- Predpisy uložené tu: 25 809; aktuálne podľa zdroja: 25 727; v zdroji zmenené od verzie uloženej tu: 82; už nie sú v zdroji: 0.
+- Nezverejnené: 290 (v zdroji zmenené od verzie uloženej tu: 81, zadržané kontrolou: 52, účinné neskôr: 110, nové v zdroji, tu ešte nezverejnené: 47); bez dôvodu: 0.
 
 ### Slov-Lex: Register opatrení · `slovakia/national/acts`
 
-- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-12-29 05:25 UTC**.
-- Predpisy uložené tu: 370; aktuálne podľa zdroja: 370; v zdroji zmenené od verzie uloženej tu: 0; už nie sú v zdroji: 0.
-- S prameňom porovnané pri tomto čítaní: 53 z 370 predpisov v repozitári; ostatné sa pri tomto čítaní neporovnávali (pozri poznámku kontroly).
-- Nezverejnené: 8 (krok zlyhal: 2, účinné neskôr: 6); bez dôvodu: 0.
+- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-12-31 05:24 UTC**.
+- Predpisy uložené tu: 371; aktuálne podľa zdroja: 371; v zdroji zmenené od verzie uloženej tu: 0; už nie sú v zdroji: 0.
+- S prameňom porovnané pri tomto čítaní: 53 z 371 predpisov v repozitári; ostatné sa pri tomto čítaní neporovnávali (pozri poznámku kontroly).
+- Nezverejnené: 10 (krok zlyhal: 2, účinné neskôr: 8); bez dôvodu: 0.
 
 ### Bratislava: register všeobecne záväzných nariadení (VZN) · `slovakia/national/acts`
 
@@ -38,7 +38,7 @@ Ako global-law meria, nakoľko je aktuálna každá krajina: [global-law FRESHNE
 
 ### Nitra: register všeobecne záväzných nariadení (VZN) · `slovakia/national/acts`
 
-- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-12-29 05:29 UTC**.
+- Oficiálny zdroj bol naposledy prečítaný a každý predpis uložený tu s ním porovnaný: **2026-12-31 05:28 UTC**.
 - Predpisy uložené tu: 113; aktuálne podľa zdroja: 113; v zdroji zmenené od verzie uloženej tu: 0; už nie sú v zdroji: 0.
 - S prameňom porovnané pri tomto čítaní: 4 z 113 predpisov v repozitári; ostatné sa pri tomto čítaní neporovnávali (pozri poznámku kontroly).
 - Nezverejnené: 3 (zadržané kontrolou: 3); bez dôvodu: 0.
