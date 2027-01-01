@@ -1,14 +1,14 @@
 {
  "schema": "lexifina-trail-freshness/1",
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "note": "How current this repository is, from its check trail (data/checks/): the day each official source was last read with every act held here checked against it. tools/checktrail.py reads the trail.",
  "checked_against_official_source": "2026-11-23",
  "totals": {
-  "acts": 27092,
+  "acts": 27100,
   "by_status": {
    "current": 0,
    "pending-change": 124,
-   "stale": 27092,
+   "stale": 27100,
    "unverified": 0,
    "source-unavailable": 0
   }
@@ -25,8 +25,8 @@
    "source": "slov-lex-op",
    "name": "Slov-Lex: Register of measures (Register opatrení)",
    "state": "available",
-   "last_successful_check": "2026-12-31",
-   "last_successful_contact": "2026-12-31"
+   "last_successful_check": "2027-01-01",
+   "last_successful_contact": "2027-01-01"
   },
   {
    "source": "bratislava-vzn",
@@ -54,8 +54,8 @@
    "source": "nitra-vzn",
    "name": "Nitra: register of generally binding regulations (VZN)",
    "state": "available",
-   "last_successful_check": "2026-12-31",
-   "last_successful_contact": "2026-12-31"
+   "last_successful_check": "2027-01-01",
+   "last_successful_contact": "2027-01-01"
   }
  ]
 }
