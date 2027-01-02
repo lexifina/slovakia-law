@@ -14,7 +14,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Slov-Lex: Register of measures (Register opatrení) · `slovakia/national/acts`
 
-- The official source last read and every act held here checked against it: **2027-01-01 05:46 UTC**.
+- The official source last read and every act held here checked against it: **2027-01-02 08:37 UTC**.
 - Acts held here: 379; current at the source: 379; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 55 of the 379 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 2 (a step failed: 2); with no reason: 0.
@@ -38,7 +38,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Nitra: register of generally binding regulations (VZN) · `slovakia/national/acts`
 
-- The official source last read and every act held here checked against it: **2027-01-01 05:50 UTC**.
+- The official source last read and every act held here checked against it: **2027-01-02 08:40 UTC**.
 - Acts held here: 113; current at the source: 113; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 4 of the 113 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 3 (held by a check: 3); with no reason: 0.
